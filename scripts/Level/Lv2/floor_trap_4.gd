@@ -9,6 +9,7 @@ func _ready() -> void:
 func activate_trap() -> void:
 	set_process(true)
 	set_physics_process(true)
+	
 	var timer = Timer.new()
 	timer.wait_time = 5.0
 	timer.one_shot = true
