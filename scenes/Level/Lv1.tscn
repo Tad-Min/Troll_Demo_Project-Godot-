@@ -13,7 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://cv6o78ycwh72" path="res://scenes/Trap/Spear.tscn" id="10_3u6yt"]
 [ext_resource type="PackedScene" uid="uid://0wdfjha3x3yw" path="res://scenes/Pause.tscn" id="12_1jteh"]
 [ext_resource type="PackedScene" uid="uid://vh566w0ipk3h" path="res://scenes/Trap/Jumper.tscn" id="14_ccrv4"]
-[ext_resource type="PackedScene" path="res://scenes/MusicBackground.tscn" id="15_8r58q"]
+[ext_resource type="PackedScene" uid="uid://su8pavg7ap8i" path="res://scenes/MusicBackground.tscn" id="15_8r58q"]
 [ext_resource type="PackedScene" uid="uid://dw0nh2pakk3la" path="res://scenes/Trap/Trapzone.tscn" id="15_qwpae"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1jteh"]
@@ -1480,7 +1480,7 @@ scale = Vector2(2, 2)
 [node name="Manager" parent="." instance=ExtResource("8_215dr")]
 
 [node name="Portal" parent="." instance=ExtResource("9_fqcln")]
-position = Vector2(115, 300)
+position = Vector2(981, 119)
 next_level_path = "res://scenes/Level/Lv2.tscn"
 stage_to_unlock = 1
 
