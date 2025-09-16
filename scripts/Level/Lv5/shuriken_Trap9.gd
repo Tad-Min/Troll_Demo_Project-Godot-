@@ -7,7 +7,7 @@ extends "res://scripts/shuriken.gd"
 
 var start_position: Vector2
 var moving_forward := true
-
+var isActive:= false
 func _ready() -> void:
 	super._ready()
 	start_position = position
@@ -17,10 +17,12 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	super._process(delta)
-	await get_tree().create_timer(2.0).timeout
+	if not isActive:
+		await get_tree().create_timer(2.0).timeout
+		isActive = true
 	if direction == Vector2.ZERO:
 		return
-	var move_amount = direction.normalized() * speed * delta
+	var move_amount = direction.normalized() * speed_move * delta
 	if moving_forward:
 		position += move_amount
 		if (position - start_position).length() >= move_distance:

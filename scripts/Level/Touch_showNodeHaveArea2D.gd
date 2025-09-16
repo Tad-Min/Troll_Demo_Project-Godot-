@@ -4,21 +4,19 @@ extends Area2D
 
 func _ready() -> void:
 	if Trap:
-		var trap = get_node(Trap)
-		trap.set_process(false)
-		trap.set_physics_process(false)
-		trap.visible  = false
-		trap.get_node("Area2D").monitoring = false
+		get_node(Trap).set_process(false)
+		get_node(Trap).set_physics_process(false)
+		get_node(Trap).visible  = false
+		get_node(Trap).get_node("Area2D").monitoring = false
 		connect("body_entered",Callable(self, "_on_body_entered"))
 	else:
 		print("Error "+ name + " Assign null")
 
 func _on_body_entered(body: Node) -> void:
-	if Trap and body.is_in_group("Player"):
-		var trap = get_node(Trap)
-		trap.set_process(true)
-		trap.set_physics_process(true)
-		trap.visible  = true
-		trap.get_node("Area2D").monitoring = true
+	if body.is_in_group("Player"):
+		get_node(Trap).set_process(true)
+		get_node(Trap).set_physics_process(true)
+		get_node(Trap).visible  = true
+		get_node(Trap).get_node("Area2D").monitoring = true
 		queue_free()
 	
