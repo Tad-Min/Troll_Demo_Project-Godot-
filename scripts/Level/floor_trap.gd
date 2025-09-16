@@ -14,9 +14,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if direction == Vector2.ZERO:
 		return
-
 	var move_amount = direction.normalized() * speed * delta
-
 	if moving_forward:
 		position += move_amount
 		if (position - start_position).length() >= move_distance:
