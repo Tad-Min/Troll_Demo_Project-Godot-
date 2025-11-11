@@ -22,6 +22,8 @@ func _process(delta: float) -> void:
 		Move(delta)
 	if isScale:
 		Scales()
+	if not isMove and not isScale:
+		set_process(false)
 
 func Move(delta: float) -> void:
 	if direction == Vector2.ZERO:
@@ -63,4 +65,5 @@ func Scales() -> bool:
 	return false
 	
 func start():
+	start_position = position
 	set_process(true)
