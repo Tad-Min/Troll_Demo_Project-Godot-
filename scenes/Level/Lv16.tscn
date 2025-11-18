@@ -1398,7 +1398,7 @@ sources/0 = SubResource("TileSetAtlasSource_trgvg")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u2jrh"]
 size = Vector2(72.6335, 9.75087)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3yxpw"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ncna2"]
 texture = ExtResource("6_843sl")
 19:1/0 = 0
 19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -2080,7 +2080,7 @@ texture = ExtResource("6_843sl")
 [sub_resource type="TileSet" id="TileSet_f7v5k"]
 tile_size = Vector2i(8, 8)
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_3yxpw")
+sources/0 = SubResource("TileSetAtlasSource_ncna2")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_srscs"]
 atlas = ExtResource("22_c2v2i")
