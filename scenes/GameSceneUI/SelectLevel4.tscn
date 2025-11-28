@@ -1,0 +1,271 @@
+[gd_scene load_steps=18 format=3 uid="uid://b5ralt6nyemgu"]
+
+[ext_resource type="Script" uid="uid://cjroiox442k41" path="res://scripts/UI_Scripts/select_level_4.gd" id="1_tj7b5"]
+[ext_resource type="Shader" uid="uid://chfkq82vmvjuu" path="res://scenes/SelectLevel2.gdshader" id="2_ji3qw"]
+[ext_resource type="Texture2D" uid="uid://8gsfsmx8fv71" path="res://assets/Jungle Asset Pack/parallax background/unnamed.jpg" id="3_oc8lb"]
+[ext_resource type="Texture2D" uid="uid://jeehyp7hpqns" path="res://assets/Jungle Asset Pack/parallax background/Window.png" id="4_wupp6"]
+[ext_resource type="FontFile" uid="uid://d081marsgcthd" path="res://assets/Jungle Asset Pack/Pixeled.ttf" id="5_stah2"]
+[ext_resource type="Texture2D" uid="uid://dakrd3uqsu42m" path="res://assets/Jungle Asset Pack/parallax background/Button.png" id="6_xtjxf"]
+[ext_resource type="Texture2D" uid="uid://cumn5lgfm4a26" path="res://assets/Jungle Asset Pack/parallax background/Screenshot 2025-10-17 152747.png" id="7_piry3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bg6gg"]
+shader = ExtResource("2_ji3qw")
+shader_parameter/speed = 0.1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0dj3"]
+atlas = ExtResource("4_wupp6")
+region = Rect2(1057, 162, 926, 741)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rf23d"]
+atlas = ExtResource("4_wupp6")
+region = Rect2(1328, 48, 344, 88)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6cj5g"]
+atlas = ExtResource("6_xtjxf")
+region = Rect2(759, 668, 181, 189)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rf23d"]
+texture = SubResource("AtlasTexture_6cj5g")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m84f5"]
+texture = SubResource("AtlasTexture_6cj5g")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a2xwi"]
+texture = ExtResource("7_piry3")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bg6gg"]
+atlas = ExtResource("6_xtjxf")
+region = Rect2(197, 1190, 181, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xv5ut"]
+atlas = ExtResource("6_xtjxf")
+region = Rect2(810, 1190, 181, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a2xwi"]
+atlas = ExtResource("6_xtjxf")
+region = Rect2(401, 1190, 181, 190)
+
+[node name="SelectLevel4" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tj7b5")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_bg6gg")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_oc8lb")
+expand_mode = 1
+
+[node name="LevelMenu" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -456.0
+offset_top = -279.0
+offset_right = 444.0
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_k0dj3")
+expand_mode = 1
+
+[node name="Title" type="TextureRect" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 277.0
+offset_top = 11.0
+offset_right = 621.0
+offset_bottom = 99.0
+texture = SubResource("AtlasTexture_rf23d")
+
+[node name="btnlv37" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 122.0
+offset_right = 184.0
+offset_bottom = 234.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "37
+"
+
+[node name="btnlv38" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 259.0
+offset_top = 122.0
+offset_right = 403.0
+offset_bottom = 234.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "38
+"
+
+[node name="btnlv39" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 482.0
+offset_top = 124.0
+offset_right = 626.0
+offset_bottom = 236.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "39
+"
+
+[node name="btnlv40" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 692.0
+offset_top = 122.0
+offset_right = 836.0
+offset_bottom = 234.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "40
+"
+
+[node name="btnlv41" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 237.0
+offset_right = 184.0
+offset_bottom = 349.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "41"
+
+[node name="btnlv42" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 239.0
+offset_right = 405.0
+offset_bottom = 351.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "42
+"
+
+[node name="btnlv43" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 482.0
+offset_top = 239.0
+offset_right = 626.0
+offset_bottom = 351.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "43
+"
+
+[node name="btnlv44" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 694.0
+offset_top = 236.0
+offset_right = 838.0
+offset_bottom = 348.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "44
+"
+
+[node name="btnlv45" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 355.0
+offset_right = 181.0
+offset_bottom = 467.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "45
+"
+
+[node name="btnlv46" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 259.0
+offset_top = 357.0
+offset_right = 403.0
+offset_bottom = 469.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "46
+"
+
+[node name="btnlv47" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 355.0
+offset_right = 627.0
+offset_bottom = 467.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "47
+"
+
+[node name="btnlv48" type="Button" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 696.0
+offset_top = 352.0
+offset_right = 840.0
+offset_bottom = 464.0
+theme_override_fonts/font = ExtResource("5_stah2")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/hover = SubResource("StyleBoxTexture_rf23d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m84f5")
+theme_override_styles/normal = SubResource("StyleBoxTexture_a2xwi")
+text = "48"
+
+[node name="btnBack" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 281.0
+offset_right = 644.0
+offset_bottom = 839.0
+scale = Vector2(0.2, 0.2)
+texture_normal = SubResource("AtlasTexture_bg6gg")
+texture_pressed = SubResource("AtlasTexture_xv5ut")
+texture_hover = SubResource("AtlasTexture_a2xwi")
+stretch_mode = 0
+
+[connection signal="pressed" from="btnBack" to="." method="_on_btn_back_pressed"]

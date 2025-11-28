@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 [gd_scene load_steps=18 format=3 uid="uid://c8nthwa52p4i8"]
+=======
+[gd_scene load_steps=21 format=3 uid="uid://2dksvogo6exi"]
+>>>>>>> Stashed changes
 
 [ext_resource type="Script" uid="uid://dfue1nrnn2mwp" path="res://scripts/UI_Scripts/select_level_3.gd" id="1_0i7vj"]
 [ext_resource type="Shader" uid="uid://chfkq82vmvjuu" path="res://scenes/SelectLevel2.gdshader" id="2_xtuwv"]
@@ -44,6 +48,18 @@ region = Rect2(810, 1190, 181, 190)
 [sub_resource type="AtlasTexture" id="AtlasTexture_a2xwi"]
 atlas = ExtResource("6_q03yg")
 region = Rect2(401, 1190, 181, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0i7vj"]
+atlas = ExtResource("6_q03yg")
+region = Rect2(197, 972, 181, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xtuwv"]
+atlas = ExtResource("6_q03yg")
+region = Rect2(810, 972, 181, 190)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0iogr"]
+atlas = ExtResource("6_q03yg")
+region = Rect2(401, 972, 181, 190)
 
 [node name="SelectLevel3" type="Control"]
 layout_mode = 3
@@ -268,6 +284,17 @@ scale = Vector2(0.2, 0.2)
 texture_normal = SubResource("AtlasTexture_bg6gg")
 texture_pressed = SubResource("AtlasTexture_xv5ut")
 texture_hover = SubResource("AtlasTexture_a2xwi")
+stretch_mode = 0
+
+[node name="NextButton" type="TextureButton" parent="."]
+offset_left = 980.0
+offset_top = 270.0
+offset_right = 1610.0
+offset_bottom = 855.0
+scale = Vector2(0.2, 0.2)
+texture_normal = SubResource("AtlasTexture_0i7vj")
+texture_pressed = SubResource("AtlasTexture_xtuwv")
+texture_hover = SubResource("AtlasTexture_0iogr")
 stretch_mode = 0
 
 [connection signal="pressed" from="btnBack" to="." method="_on_btn_back_pressed"]
