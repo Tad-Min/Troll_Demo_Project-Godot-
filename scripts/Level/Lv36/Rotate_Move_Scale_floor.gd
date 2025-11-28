@@ -1,6 +1,5 @@
 extends Node2D
 
-
 @export var speedMove: float
 @export var moveLoop:= false
 @export var newPosition: Vector2
