@@ -1407,7 +1407,7 @@ size = Vector2(55, 51)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ue8i4"]
 size = Vector2(212.712, 5.39425)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_stayf"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p8e50"]
 texture = ExtResource("4_stayf")
 19:1/0 = 0
 19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -2088,7 +2088,7 @@ texture = ExtResource("4_stayf")
 
 [sub_resource type="TileSet" id="TileSet_p8e50"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_stayf")
+sources/0 = SubResource("TileSetAtlasSource_p8e50")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_stayf"]
 size = Vector2(492, 42)
