@@ -22,12 +22,10 @@ build/
 *.lock
 *.tmp
 
-# Bỏ qua toàn bộ file export, trừ file PCK chính thức
+# Bỏ qua các file build đã xuất
 /export/*
-!/export/*.pck
-
-# Bỏ qua toàn bộ file release, trừ file APK chính thức
+/Export_file/*.pck
 /release/*
-!/release/*.apk
 
 [Bb]in/*
+/addons/AdmobPlugin/bin/
